@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.egg-info/
+logs/
+/clientes.csv
+dist/
+build/

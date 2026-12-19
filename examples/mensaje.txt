@@ -1,0 +1,1 @@
+Hola {nombre}, te recordamos tu cita de mañana. Si necesitas cambiarla, respóndenos por este medio.

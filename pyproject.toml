@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "avisos-clientes"
+version = "0.1.0"
+description = "Avisos por SMS y email a clientes que dieron su permiso"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+avisos-clientes = "avisos_clientes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

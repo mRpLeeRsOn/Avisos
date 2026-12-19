@@ -1,0 +1,4 @@
+nombre,telefono,email,consentimiento_sms,consentimiento_email,baja
+Cliente Ejemplo,5512345678,cliente@ejemplo.com,si,si,no
+Sin Permiso SMS,5598765432,otro@ejemplo.com,no,si,no
+Dado de Baja,5511112222,baja@ejemplo.com,si,si,si
